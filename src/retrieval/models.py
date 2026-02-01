@@ -11,6 +11,7 @@ class RetrievalResult(BaseModel):
     page_number: int
     chunk_index: int
     similarity_score: float
+    rrf_score: float | None = None
 
 
 class SynthesisResponse(BaseModel):

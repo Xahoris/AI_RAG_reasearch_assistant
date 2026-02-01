@@ -30,9 +30,10 @@ def main() -> None:
         print(f"\nSources ({len(response.sources)}):")
         for source in response.sources:
             similarity_pct = source.similarity_score * 100
+            rrf_info = f", RRF: {source.rrf_score:.4f}" if source.rrf_score else ""
             print(
                 f"  - {source.source_pdf}, p.{source.page_number} "
-                f"(similarity: {similarity_pct:.1f}%)"
+                f"(similarity: {similarity_pct:.1f}%{rrf_info})"
             )
 
     print("=" * 50)

@@ -16,6 +16,9 @@ DEFAULT_CHUNK_OVERLAP = 50
 DEFAULT_EMBEDDING_MODEL = "text-embedding-3-small"
 DEFAULT_EMBEDDING_BATCH_SIZE = 100
 DEFAULT_RETRIEVAL_TOP_K = 5
+DEFAULT_NUM_SUB_QUERIES = 3
+DEFAULT_PER_QUERY_TOP_K = 5
+DEFAULT_RRF_CONSTANT = 60
 DEFAULT_LLM_MODEL = "gpt-4o-mini"
 DEFAULT_LLM_TEMPERATURE = 0.2
 
@@ -42,6 +45,9 @@ class Settings(BaseSettings):
 
     # Retrieval & LLM settings
     retrieval_top_k: int = DEFAULT_RETRIEVAL_TOP_K
+    num_sub_queries: int = DEFAULT_NUM_SUB_QUERIES
+    per_query_top_k: int = DEFAULT_PER_QUERY_TOP_K
+    rrf_constant: int = DEFAULT_RRF_CONSTANT
     llm_model: str = DEFAULT_LLM_MODEL
     llm_temperature: float = DEFAULT_LLM_TEMPERATURE
 
